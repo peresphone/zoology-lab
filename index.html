@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#16403b" />
+    <meta
+      name="description"
+      content="آزمایشگاه مبانی زیست‌شناسی جانوری – دانشگاه آزاد اسلامی واحد تهران مرکزی – امید حاجی‌کندی"
+    />
+    <title>آزمایشگاه مبانی زیست‌شناسی جانوری</title>
+    <script>
+      // جلوگیری از پرش تم هنگام بارگذاری
+      try {
+        var t = localStorage.getItem('zoology-theme')
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark')
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
