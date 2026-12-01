@@ -35,7 +35,7 @@ React 18، Vite 5، Tailwind CSS 3، Framer Motion، React Router (HashRouter)،
 
 با هر push روی شاخه `main`، گردش‌کار `.github/workflows/deploy.yml` پروژه را build کرده و روی GitHub Pages منتشر می‌کند.
 
-آدرس سایت: https://zafarzamens-ctrl.github.io/zoology-lab/
+آدرس سایت: https://peresphone.github.io/zoology-lab/
 
 ## یادداشت
 
